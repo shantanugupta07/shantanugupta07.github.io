@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shantanu Gupta — Full Stack Engineer</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Shantanu Gupta — Full Stack Developer specializing in Java, Spring Boot, React, and scalable distributed architectures."
+  />
+  <meta name="author" content="Shantanu Gupta" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Shantanu Gupta — Full Stack Engineer" />
+  <meta
+    property="og:description"
+    content="Full Stack Developer building scalable web applications with Java, Spring Boot, React, and PostgreSQL."
+  />
+
+  <!-- Custom SVG Monogram Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B365D'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-size='28' font-weight='600' fill='%23FAFAF8'%3ESG%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Fonts: Newsreader (Editorial Serif), Inter (Clean Sans), JetBrains Mono (Metadata) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Prevent theme flash on load -->
+  <script>
+    (function () {
+      const saved = localStorage.getItem("theme");
+      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const theme = saved || (prefersDark ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Shantanu Gupta — Home">
+        <span class="brand-monogram" aria-hidden="true">SG</span>
+        <span class="brand-name">Shantanu Gupta</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#publication" class="nav-link">Research</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Toggle light/dark mode"
+        >
+          <!-- Sun icon (shown in dark mode) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <!-- Moon icon (shown in light mode) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-eyebrow reveal">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Full Stack Developer &middot; Noida, India</span>
+        </div>
+
+        <h1 class="hero-title reveal">
+          Engineering resilient systems &amp; <em>thoughtful</em> web interfaces.
+        </h1>
+
+        <p class="hero-lead reveal">
+          I’m <strong>Shantanu Gupta</strong>, a Full Stack Developer specializing in
+          <strong>Java</strong>, <strong>Spring Boot</strong>, and <strong>React</strong>.
+          I architect scalable monolithic and microservices backends, optimize relational
+          databases, and craft clean, responsive frontends.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#contact" class="btn btn-primary">
+            Get in Touch
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"></path>
+            </svg>
+          </a>
+          <a href="#projects" class="btn btn-secondary">View Selected Work</a>
+          <a
+            href="https://github.com/shantanugupta07"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-ghost"
+          >
+            GitHub
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 14L14 6M8 6h6v6"></path>
+            </svg>
+          </a>
+          <a
+            href="https://linkedin.com/in/shantanugupta0702"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-ghost"
+          >
+            LinkedIn
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 14L14 6M8 6h6v6"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">01</span>
+          <h2 class="section-title">About</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <p class="lead-paragraph">
+              I focus on building software that is dependable under the hood and effortless on the surface.
+            </p>
+            <p>
+              With an M.Tech in Computer Science &amp; Engineering from Amity University and industry experience
+              at Hexaview Technologies, I work across the full application lifecycle — from designing normalized
+              PostgreSQL and MySQL schemas and secure Spring Boot REST APIs to building modular React user
+              interfaces and deploying in Linux environments.
+            </p>
+            <p>
+              Beyond production engineering, I enjoy exploring distributed systems, algorithmic visualization,
+              and applied research in blockchain security.
+            </p>
+          </div>
+
+          <aside class="about-meta card reveal" aria-label="Quick profile details">
+            <h3 class="meta-heading">At a Glance</h3>
+            <dl class="meta-list">
+              <div class="meta-row">
+                <dt>Role</dt>
+                <dd>Full Stack Developer</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Core Stack</dt>
+                <dd>Java, Spring Boot, React</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Architecture</dt>
+                <dd>Monolithic &amp; Microservices</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Education</dt>
+                <dd>M.Tech &amp; B.Tech in CSE</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Location</dt>
+                <dd>Noida, India</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">02</span>
+          <h2 class="section-title">Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item card reveal">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Associate Application Engineer — Full Stack Developer</h3>
+                <p class="timeline-company">Hexaview Technologies</p>
+              </div>
+              <span class="timeline-date">Apr 2025 &mdash; May 2026</span>
+            </div>
+
+            <ul class="timeline-bullets">
+              <li>Developed end-to-end full stack web applications using <strong>Java, Spring Boot, and React</strong>.</li>
+              <li>Built scalable backend services and RESTful APIs leveraging <strong>Spring Boot, Hibernate, and JPA</strong>.</li>
+              <li>Implemented responsive, accessible UI components with <strong>React, JavaScript, HTML, and CSS</strong>.</li>
+              <li>Contributed across both <strong>Monolithic</strong> and <strong>Microservices</strong> system architectures.</li>
+              <li>Designed, queried, and optimized relational databases in <strong>PostgreSQL</strong> and <strong>MySQL</strong>.</li>
+              <li>Deployed, monitored, and debugged production applications in <strong>Linux</strong> environments, collaborating via <strong>Git</strong>.</li>
+            </ul>
+
+            <div class="tag-list">
+              <span class="tag">Java</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">Hibernate / JPA</span>
+              <span class="tag">React</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Microservices</span>
+              <span class="tag">Linux</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">03</span>
+          <h2 class="section-title">Selected Projects</h2>
+        </div>
+
+        <div class="project-filters reveal" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Full Stack</button>
+          <button type="button" class="filter-btn" data-filter="systems" role="tab" aria-selected="false">Blockchain &amp; AI</button>
+          <button type="button" class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">Interactive Web</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card card reveal" data-category="fullstack">
+            <div class="project-top">
+              <span class="project-date">Sep 2024 &mdash; Oct 2024</span>
+              <a
+                href="https://github.com/shantanugupta07"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View Banking System on GitHub"
+              >
+                GitHub
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 14L14 6M8 6h6v6"></path>
+                </svg>
+              </a>
+            </div>
+            <h3 class="project-title">Banking System</h3>
+            <p class="project-desc">
+              A secure banking platform featuring account lifecycle management, transactional integrity,
+              and structured relational persistence built on a Spring Boot backend.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Java</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">REST APIs</span>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card card reveal" data-category="fullstack">
+            <div class="project-top">
+              <span class="project-date">Aug 2024 &mdash; Sep 2024</span>
+              <a
+                href="https://github.com/shantanugupta07"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View Healthcare Management System on GitHub"
+              >
+                GitHub
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 14L14 6M8 6h6v6"></path>
+                </svg>
+              </a>
+            </div>
+            <h3 class="project-title">Healthcare Management System</h3>
+            <p class="project-desc">
+              Full stack clinical administration platform implementing role-based access control (RBAC)
+              for patients, practitioners, and administrators with Hibernate ORM and React.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Java</span>
+              <span class="tag">Hibernate</span>
+              <span class="tag">React</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">RBAC</span>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card card reveal" data-category="systems">
+            <div class="project-top">
+              <span class="project-date">Jul 2024 &mdash; Sep 2024</span>
+              <a
+                href="https://github.com/shantanugupta07"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View Blockchain Voting System on GitHub"
+              >
+                GitHub
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 14L14 6M8 6h6v6"></path>
+                </svg>
+              </a>
+            </div>
+            <h3 class="project-title">Blockchain Voting System</h3>
+            <p class="project-desc">
+              Decentralized electronic voting platform powered by Ethereum smart contracts, ensuring
+              tamper-evident ballot recording and transparent tally verification.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Ethereum</span>
+              <span class="tag">Smart Contracts</span>
+              <span class="tag">Blockchain</span>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card card reveal" data-category="frontend">
+            <div class="project-top">
+              <span class="project-date">May 2024 &mdash; Jun 2024</span>
+              <a
+                href="https://github.com/shantanugupta07"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View Sorting and Graph Visualizers on GitHub"
+              >
+                GitHub
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 14L14 6M8 6h6v6"></path>
+                </svg>
+              </a>
+            </div>
+            <h3 class="project-title">Sorting &amp; Graph Visualizers</h3>
+            <p class="project-desc">
+              Interactive browser-based educational tools illustrating classic sorting and graph traversal
+              algorithms step-by-step with smooth visual animations.
+            </p>
+            <div class="tag-list">
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Algorithms</span>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card card reveal" data-category="systems">
+            <div class="project-top">
+              <span class="project-date">Jan 2023 &mdash; Apr 2023</span>
+              <a
+                href="https://github.com/shantanugupta07"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View Hate Speech Detection on GitHub"
+              >
+                GitHub
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 14L14 6M8 6h6v6"></path>
+                </svg>
+              </a>
+            </div>
+            <h3 class="project-title">Hate Speech Detection</h3>
+            <p class="project-desc">
+              Deep learning text classification pipeline built with TensorFlow and Keras to detect and
+              categorize abusive language across user-generated content.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">TensorFlow</span>
+              <span class="tag">Keras</span>
+              <span class="tag">NLP</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publication Section -->
+    <section class="section section-alt" id="publication">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">04</span>
+          <h2 class="section-title">Research &amp; Publication</h2>
+        </div>
+
+        <article class="publication-card card reveal">
+          <div class="publication-meta">
+            <span class="badge">Conference Paper</span>
+            <span class="publication-date">January 2025</span>
+          </div>
+          <h3 class="publication-title">
+            Blockchain in Electronic Voting: A Systematic Review of Security, Scalability, and Emerging Technologies
+          </h3>
+          <p class="publication-desc">
+            A comprehensive academic review examining cryptographic security guarantees, consensus scalability
+            bottlenecks, and emerging architectural paradigms for decentralized electronic voting systems.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">05</span>
+          <h2 class="section-title">Technical Expertise</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group card reveal">
+            <h3 class="skill-heading">Backend</h3>
+            <div class="tag-list">
+              <span class="tag">Java</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">Hibernate</span>
+              <span class="tag">JPA</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">REST APIs</span>
+            </div>
+          </div>
+
+          <div class="skill-group card reveal">
+            <h3 class="skill-heading">Frontend</h3>
+            <div class="tag-list">
+              <span class="tag">React</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">Bootstrap</span>
+            </div>
+          </div>
+
+          <div class="skill-group card reveal">
+            <h3 class="skill-heading">Architecture &amp; Databases</h3>
+            <div class="tag-list">
+              <span class="tag">Monolithic</span>
+              <span class="tag">Microservices</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Redis</span>
+              <span class="tag">Kafka</span>
+            </div>
+          </div>
+
+          <div class="skill-group card reveal">
+            <h3 class="skill-heading">DevOps &amp; Tooling</h3>
+            <div class="tag-list">
+              <span class="tag">Docker</span>
+              <span class="tag">Linux</span>
+              <span class="tag">Git</span>
+              <span class="tag">Maven</span>
+              <span class="tag">Gradle</span>
+              <span class="tag">Ngrok</span>
+            </div>
+          </div>
+
+          <div class="skill-group card skill-group-wide reveal">
+            <h3 class="skill-heading">Computer Science Fundamentals</h3>
+            <div class="tag-list">
+              <span class="tag">Data Structures &amp; Algorithms</span>
+              <span class="tag">Object-Oriented Programming</span>
+              <span class="tag">Database Management Systems</span>
+              <span class="tag">Computer Networks</span>
+              <span class="tag">Operating Systems</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">06</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="education-list">
+          <div class="education-row card reveal">
+            <div class="education-main">
+              <h3 class="education-degree">M.Tech in Computer Science &amp; Engineering</h3>
+              <p class="education-school">Amity University, Noida</p>
+            </div>
+            <div class="education-aside">
+              <span class="education-year">2025</span>
+              <span class="education-grade">CGPA 7.85</span>
+            </div>
+          </div>
+
+          <div class="education-row card reveal">
+            <div class="education-main">
+              <h3 class="education-degree">B.Tech in Computer Science &amp; Engineering</h3>
+              <p class="education-school">Amity University, Noida</p>
+            </div>
+            <div class="education-aside">
+              <span class="education-year">2023</span>
+              <span class="education-grade">CGPA 7.52</span>
+            </div>
+          </div>
+
+          <div class="education-row card reveal">
+            <div class="education-main">
+              <h3 class="education-degree">Senior Secondary &amp; Secondary (CBSE)</h3>
+              <p class="education-school">Cambridge School, Noida</p>
+            </div>
+            <div class="education-aside">
+              <span class="education-year">2017 &mdash; 2019</span>
+              <span class="education-grade">Class XII: 88% &middot; Class X: 9.2 CGPA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-box card reveal">
+          <span class="section-index">07 &mdash; Contact</span>
+          <h2 class="contact-title">Let’s build something <em>enduring</em>.</h2>
+          <p class="contact-desc">
+            I’m always open to discussing full stack engineering roles, architectural challenges,
+            or collaborative projects. Feel free to reach out directly.
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:shantanugupta0702@gmail.com" class="btn btn-primary">
+              shantanugupta0702@gmail.com
+            </a>
+            <button
+              type="button"
+              class="btn btn-secondary"
+              id="copy-email-btn"
+              data-email="shantanugupta0702@gmail.com"
+            >
+              Copy Email
+            </button>
+          </div>
+
+          <div class="contact-links">
+            <a href="tel:+919958356721" class="contact-link">
+              <span class="contact-link-label">Phone</span>
+              <span class="contact-link-value">+91 99583 56721</span>
+            </a>
+            <a
+              href="https://linkedin.com/in/shantanugupta0702"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-link"
+            >
+              <span class="contact-link-label">LinkedIn</span>
+              <span class="contact-link-value">linkedin.com/in/shantanugupta0702</span>
+            </a>
+            <a
+              href="https://github.com/shantanugupta07"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-link"
+            >
+              <span class="contact-link-label">GitHub</span>
+              <span class="contact-link-value">github.com/shantanugupta07</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span id="year">2026</span> Shantanu Gupta. Crafted with precision.</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Subtle toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
