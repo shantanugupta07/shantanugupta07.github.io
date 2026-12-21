@@ -882,21 +882,6 @@ button {
   color: var(--text-muted);
 }
 
-.education-aside {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  flex-shrink: 0;
-  text-align: right;
-}
-
-.education-grade {
-  font-family: var(--font-mono);
-  font-size: 0.84rem;
-  font-weight: 500;
-  color: var(--brass);
-}
-
 /* ==========================================================================
    Contact & Footer
    ========================================================================== */
@@ -1071,11 +1056,6 @@ button {
   .education-row {
     flex-direction: column;
     align-items: flex-start;
-  }
-
-  .education-aside {
-    align-items: flex-start;
-    text-align: left;
   }
 
   .contact-box {
