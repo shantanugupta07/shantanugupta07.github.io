@@ -539,6 +539,12 @@ button {
 /* ==========================================================================
    Experience
    ========================================================================== */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
 .timeline-item {
   padding: 2.25rem;
 }
@@ -593,9 +599,15 @@ button {
   margin-bottom: 0;
 }
 
-.timeline-bullets strong {
+.timeline-bullets strong,
+.timeline-desc strong {
   color: var(--text);
   font-weight: 500;
+}
+
+.timeline-desc {
+  margin: 0;
+  color: var(--text-muted);
 }
 
 /* ==========================================================================
@@ -842,21 +854,15 @@ button {
   display: flex;
   flex-direction: column;
   align-items: flex-end;
-  gap: 0.2rem;
   flex-shrink: 0;
   text-align: right;
 }
 
-.education-year {
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
-  color: var(--brass);
-  font-weight: 500;
-}
-
 .education-grade {
-  font-size: 0.86rem;
-  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--brass);
 }
 
 /* ==========================================================================
@@ -897,8 +903,10 @@ button {
 
 .contact-links {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
+  max-width: 640px;
+  margin-inline: auto;
   padding-top: 2rem;
   border-top: 1px solid var(--border);
   text-align: left;
